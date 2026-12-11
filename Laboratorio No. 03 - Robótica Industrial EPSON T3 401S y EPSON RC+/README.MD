@@ -386,8 +386,7 @@ Todos los videos comienzan con la introducción oficial del LabSIR.
 
 | Video | Enlace |
 |---|---|
-| Simulación en EPSON RC+ 7.0 (trayectoria completa) e implementación física en el T3-401S | *Enlace pendiente* |
-| Gripper neumático levantando un huevo | *Enlace pendiente* |
+| Simulación en EPSON RC+ 7.0 e implementación física en el T3-401S | *Enlace pendiente* |
 
 ---
 
