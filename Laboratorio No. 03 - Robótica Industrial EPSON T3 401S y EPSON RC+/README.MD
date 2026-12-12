@@ -386,7 +386,7 @@ Todos los videos comienzan con la introducción oficial del LabSIR.
 
 | Video | Enlace |
 |---|---|
-| Simulación en EPSON RC+ 7.0 e implementación física en el T3-401S | *Enlace pendiente* |
+| Simulación en EPSON RC+ 7.0 e implementación física en el T3-401S | https://youtu.be/hhs1zhrJP30 |
 
 ---
 
